@@ -5,3 +5,4 @@ redninjasir:
 ---------------------------------------------------------------------
 Peep02354: 
 -add function in item.java to move around.
+-add String input for scoreboard
